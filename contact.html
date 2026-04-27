@@ -1,0 +1,134 @@
+
+<html>
+<head>
+    <title>Contact</title>
+
+    <style>
+
+        body{
+            font-family: arial;
+            background: linear-gradient(to right, #e3f2fd, #ffffff);
+            text-align: center;
+        }
+
+        h2{
+            padding: 15px;
+            color: black;
+        }
+
+        .navbar{
+            background: black;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .navbar a{
+            color: white;
+            margin: 10px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .navbar a:hover{
+            color: yellow;
+        }
+
+        button{
+            background: blue;
+            color: #f2f2f2;
+            padding: 10px 20px;
+            border-radius: 5px;
+            border: none;
+            margin-top: 10px;
+        }
+
+        button:hover{
+            background-color: darkblue;
+            color: #f2f2f2;
+            cursor: pointer;;
+        }
+
+        .box{
+            color: #e3f2fd;
+            width: 300px;
+            margin: 40px auto;
+            border-radius: 10px;
+            box-shadow: 0 5px 10px gray;
+        }
+
+        input,textarea{
+            width: 90%;
+            padding: 8px;
+            margin: 10px;
+            border-radius: 5px;
+            border: 1px solid rgb(128, 128, 128);
+            
+        }
+
+      
+        
+        button{
+            background: green;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            margin-bottom: 15px;
+           
+        }
+
+        button:hover{
+            background: darkgreen;
+            color: white;
+            cursor: pointer;
+        }
+
+       
+    </style>
+</head>
+<body>
+      
+    <div class="navbar">
+        <a href="Home.html">Home</a>
+        <a href="Product.html">Product</a>
+        <a href="contact.html">Contact</a>
+        <a href="Gallery.html">Gallery</a>
+
+    </div>  
+
+    <div class="box">
+        <h2>Contact Us</h2>
+        
+        <input type="text" id="name" placeholder="Enter Name"><br>
+        <input type="email" id="email" placeholder="Enter Email"><br>
+
+        <textarea id="msg" placeholder="Your Message"></textarea><br>
+
+        <button onclick="ValidateForm()">Submit</button>
+        
+    </div>
+
+    <script>
+
+             function ValidateForm(){
+                let name = document.getElementById("name").value;
+                let email = document.getElementById("email").value;
+                let msg = document.getElementById("msg").value;
+
+                if(name=="" || email=="" || msg==""){
+	                alert("Please fill all fields ");
+                }
+                else{
+	                alert("message Sent Successfuly");
+                 }   
+             }
+
+
+
+        </script>
+
+
+
+
+</body> 
+</html>
